@@ -28,8 +28,8 @@ const EditVoucher = () => {
   });
 
   // State for farms and agents data
-  const [farms, setFarms] = useState<any[]>([]);
-  const [agents, setAgents] = useState<any[]>([]);
+  const [farms, setFarms] = useState<Array<{farm_id: string, owner_name: string}>>([]);
+  const [agents, setAgents] = useState<Array<{agent_id: string, agent_name: string, company_name: string}>>([]);
 
   // Fetch voucher data when component loads
   useEffect(() => {
